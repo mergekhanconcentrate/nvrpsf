@@ -1,0 +1,14 @@
+{
+    "name": "fractionthebaran/cryptoinvestmenttracker",
+    "description": "Nextcloud app for tracking crypto investments with live Binance prices",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "OCA\\CryptoInvestmentTracker\\": "lib/"
+        }
+    },
+    "require": {
+        "php": ">=8.1"
+    }
+}

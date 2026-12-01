@@ -1,0 +1,381 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+/* Outer page wrap */
+#cit-app {
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+    color: var(--color-main-text);
+    background: var(--color-main-background);
+    box-sizing: border-box;
+}
+
+.cit-header {
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+}
+
+.cit-header h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+/* Two side-by-side totals cards (collapse to one column on narrow screens) */
+.cit-totals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.cit-totals-card {
+    background: var(--color-main-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-large, 8px);
+    padding: 14px 18px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.cit-totals-card h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin: 0 0 10px;
+    color: var(--color-text-maxcontrast);
+    font-weight: 600;
+}
+
+.cit-totals-card.cit-totals-all {
+    background: var(--color-background-hover);
+}
+
+.cit-totals {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.cit-totals > div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.cit-totals .cit-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--color-text-maxcontrast);
+}
+
+.cit-totals span:not(.cit-label) {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Tabs */
+.cit-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+    background: var(--color-main-background);
+    padding: 6px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-large, 8px);
+}
+
+.cit-tab {
+    padding: 8px 16px;
+    background: var(--color-main-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius, 6px);
+    color: var(--color-main-text);
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.12s, color 0.12s, box-shadow 0.12s;
+    white-space: nowrap;
+}
+
+.cit-tab:hover {
+    background: var(--color-background-hover);
+}
+
+.cit-tab.active {
+    background: var(--color-primary-element, var(--color-primary, #0082c9));
+    color: var(--color-primary-element-text, #ffffff);
+    border-color: var(--color-primary-element, var(--color-primary, #0082c9));
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* Actions */
+.cit-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.cit-actions button {
+    min-height: 36px;
+}
+
+.cit-status {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--color-text-maxcontrast);
+}
+
+/* Table — desktop */
+.cit-table-wrap {
+    overflow-x: auto;
+    background: var(--color-main-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-large, 8px);
+}
+
+.cit-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: var(--color-main-background);
+}
+
+.cit-table th,
+.cit-table td {
+    padding: 10px 12px;
+    text-align: right;
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-main-background);
+}
+
+.cit-table th:first-child,
+.cit-table td:first-child {
+    text-align: left;
+}
+
+.cit-table thead th {
+    background: var(--color-background-hover);
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.cit-table tbody tr {
+    background: var(--color-main-background);
+}
+
+.cit-table tbody tr:nth-child(even) td {
+    background: var(--color-background-hover);
+}
+
+.cit-table tbody tr:hover td {
+    background: var(--color-background-dark, var(--color-background-hover));
+}
+
+.cit-table tfoot td {
+    background: var(--color-background-hover);
+}
+
+.cit-table input {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background: var(--color-main-background);
+    color: var(--color-main-text);
+    box-sizing: border-box;
+    text-align: right;
+    font-size: 14px;
+}
+
+.cit-table input[type="text"] {
+    text-align: left;
+}
+
+.cit-pl-positive {
+    color: #1aab3d;
+    font-weight: 600;
+}
+
+.cit-pl-negative {
+    color: #d83a3a;
+    font-weight: 600;
+}
+
+.cit-empty {
+    padding: 24px;
+    text-align: center;
+    color: var(--color-text-maxcontrast);
+    background: var(--color-main-background);
+}
+
+/* ============================================================ */
+/* Mobile — reflow table into stacked cards                      */
+/* ============================================================ */
+@media (max-width: 768px) {
+    /* Hard cap horizontal width so wide content (long tab lists, long tooltips)
+       can't push the page wider than the viewport. */
+    #cit-app {
+        padding: 12px;
+        overflow-x: hidden;
+        max-width: 100%;
+    }
+
+    .cit-header h1 {
+        font-size: 18px;
+    }
+
+    /* Totals: single column, label–value on one line each */
+    .cit-totals {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .cit-totals > div {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+    }
+
+    .cit-totals span:not(.cit-label) {
+        font-size: 16px;
+    }
+
+    /* Tabs: horizontal scroll instead of wrap so we don't eat vertical space */
+    .cit-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .cit-tab {
+        flex: 0 0 auto;
+    }
+
+    /* Actions: 2-column grid — works whether or not all 4 buttons fit content,
+       since grid columns are fixed at 1fr/1fr regardless of button text length. */
+    .cit-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+    }
+
+    .cit-actions button {
+        width: 100%;
+        padding: 10px 8px;
+        font-size: 13px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .cit-status {
+        grid-column: 1 / -1;
+        margin-left: 0;
+        margin-top: 4px;
+        text-align: center;
+    }
+
+    /* Kill table semantics for layout. Each <tr> becomes a card; each <td>
+       becomes a stacked label/value pair inside that card. */
+    .cit-table-wrap {
+        overflow: visible;
+        border: none;
+        background: transparent;
+        padding: 0;
+    }
+
+    .cit-table,
+    .cit-table thead,
+    .cit-table tbody,
+    .cit-table tfoot,
+    .cit-table tr,
+    .cit-table td,
+    .cit-table th {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .cit-table thead {
+        display: none;
+    }
+
+    .cit-table tbody tr,
+    .cit-table tfoot tr {
+        border: 1px solid var(--color-border);
+        border-radius: var(--border-radius-large, 8px);
+        padding: 12px;
+        margin-bottom: 10px;
+        background: var(--color-main-background);
+    }
+
+    /* Reset desktop zebra-striping — it's confusing in card form */
+    .cit-table tbody tr:nth-child(even) td,
+    .cit-table tbody tr:hover td {
+        background: transparent;
+    }
+
+    /* Each cell is a stacked label-above-value block. No flex tricks. */
+    .cit-table td {
+        display: block;
+        padding: 6px 0;
+        border: none;
+        background: transparent;
+        text-align: left;
+    }
+
+    .cit-table td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--color-text-maxcontrast);
+        margin-bottom: 4px;
+    }
+
+    /* The value span inside read-only cells */
+    .cit-table td > span {
+        display: block;
+        font-size: 15px;
+        color: var(--color-main-text);
+    }
+
+    /* Inputs are full width on their own row */
+    .cit-table input {
+        width: 100%;
+        text-align: left;
+        font-size: 16px; /* prevents iOS Safari zoom-on-focus */
+        padding: 8px 10px;
+    }
+
+    /* Hide the placeholder colspan="4" cell in the new-row */
+    .cit-new-row td[colspan] {
+        display: none;
+    }
+
+    /* The "Remove" / "Add" button cell — no label, full width */
+    .cit-table td[data-label=""] {
+        padding-top: 8px;
+    }
+
+    .cit-table td[data-label=""] button {
+        width: 100%;
+        padding: 8px;
+    }
+
+    .cit-table td[data-label=""]::before {
+        display: none;
+    }
+
+    .cit-new-row {
+        background: var(--color-background-hover);
+    }
+}
+
